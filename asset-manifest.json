@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cat-swiper/static/css/main.7c710225.css",
+    "main.js": "/cat-swiper/static/js/main.0daa3963.js",
+    "static/js/453.060882c8.chunk.js": "/cat-swiper/static/js/453.060882c8.chunk.js",
+    "index.html": "/cat-swiper/index.html",
+    "main.7c710225.css.map": "/cat-swiper/static/css/main.7c710225.css.map",
+    "main.0daa3963.js.map": "/cat-swiper/static/js/main.0daa3963.js.map",
+    "453.060882c8.chunk.js.map": "/cat-swiper/static/js/453.060882c8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7c710225.css",
+    "static/js/main.0daa3963.js"
+  ]
+}
