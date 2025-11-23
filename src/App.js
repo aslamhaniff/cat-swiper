@@ -1,23 +1,28 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import CatSwiper from "./CatSwiper";
+import "./App.css";
 
 function App() {
+  const [likedCats, setLikedCats] = useState([]);
+
+  const handleLike = (cat) => {
+    setLikedCats([...likedCats, cat]);
+  };
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <h1>Find Your Favourite Kitty</h1>
+      <CatSwiper onLike={handleLike} />
+      {likedCats.length > 0 && (
+        <div className="summary">
+          <h2>You liked {likedCats.length} cats!</h2>
+          <div className="liked-cats">
+            {likedCats.map((cat, index) => (
+              <img key={index} src={cat} alt={`liked cat ${index}`} />
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   );
 }
